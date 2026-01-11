@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "updated": "2026-01-01T00:00:00Z",
-  "total": 40,
+  "version": "1.2.5",
+  "updated": "2026-01-10T00:00:00Z",
+  "total": 49,
   "skills": [
     {
       "name": "frontend-design",
@@ -523,6 +523,132 @@
       "downloads": 0,
       "featured": false,
       "verified": false
+    },
+    {
+      "name": "enterprise-frontend-react",
+      "description": "企业级前端开发流程（React + Material UI + TailwindCSS + Vite）。用于工程化脚手架、组件模块化规范与ESLint/Prettier质量门禁。",
+      "category": "development",
+      "author": "skillcreatorai",
+      "source": "skillcreatorai/Ai-Agent-Skills",
+      "license": "MIT",
+      "path": "skills/enterprise-frontend-react",
+      "stars": 100,
+      "downloads": 0,
+      "featured": true,
+      "verified": true,
+      "tags": ["react", "vite", "mui", "tailwind", "eslint", "prettier"]
+    },
+    {
+      "name": "enterprise-backend-springboot",
+      "description": "企业级后端开发流程（Java JDK21 + Spring Boot + Spring Security + PostgreSQL）。用于REST规范、权限控制与数据访问层落地。",
+      "category": "development",
+      "author": "skillcreatorai",
+      "source": "skillcreatorai/Ai-Agent-Skills",
+      "license": "MIT",
+      "path": "skills/enterprise-backend-springboot",
+      "stars": 100,
+      "downloads": 0,
+      "featured": true,
+      "verified": true,
+      "tags": ["java", "jdk21", "spring-boot", "spring-security", "postgresql"]
+    },
+    {
+      "name": "enterprise-database-postgresql",
+      "description": "企业级PostgreSQL数据库设计与迁移流程。用于Schema建模、索引约束策略、Flyway/Liquibase迁移与连接池调优。",
+      "category": "development",
+      "author": "skillcreatorai",
+      "source": "skillcreatorai/Ai-Agent-Skills",
+      "license": "MIT",
+      "path": "skills/enterprise-database-postgresql",
+      "stars": 100,
+      "downloads": 0,
+      "featured": true,
+      "verified": true,
+      "tags": ["postgresql", "flyway", "liquibase", "schema", "performance"]
+    },
+    {
+      "name": "enterprise-testing",
+      "description": "企业级测试流程配置与落地（Jest+RTL、JUnit5+Mockito、RestAssured/Postman、Cypress/Selenium）。用于分层测试策略与覆盖率门禁。",
+      "category": "development",
+      "author": "skillcreatorai",
+      "source": "skillcreatorai/Ai-Agent-Skills",
+      "license": "MIT",
+      "path": "skills/enterprise-testing",
+      "stars": 100,
+      "downloads": 0,
+      "featured": true,
+      "verified": true,
+      "tags": ["jest", "rtl", "junit5", "mockito", "restassured", "cypress"]
+    },
+    {
+      "name": "enterprise-cicd",
+      "description": "企业级CI/CD流程（GitHub Actions或Jenkins）。用于自动化构建、测试、质量门禁、覆盖率与多环境部署回滚。",
+      "category": "development",
+      "author": "skillcreatorai",
+      "source": "skillcreatorai/Ai-Agent-Skills",
+      "license": "MIT",
+      "path": "skills/enterprise-cicd",
+      "stars": 100,
+      "downloads": 0,
+      "featured": true,
+      "verified": true,
+      "tags": ["github-actions", "jenkins", "cicd", "coverage", "quality-gate"]
+    },
+    {
+      "name": "enterprise-documentation-openapi",
+      "description": "企业级文档规范（Swagger/OpenAPI、架构设计、开发规范）。用于API契约生成、架构文档维护与CI联动校验。",
+      "category": "productivity",
+      "author": "skillcreatorai",
+      "source": "skillcreatorai/Ai-Agent-Skills",
+      "license": "MIT",
+      "path": "skills/enterprise-documentation-openapi",
+      "stars": 100,
+      "downloads": 0,
+      "featured": true,
+      "verified": true,
+      "tags": ["openapi", "swagger", "architecture", "documentation"]
+    },
+    {
+      "name": "backend-fastapi",
+      "description": "Build production-grade Python backends with FastAPI: REST, Pydantic validation, async, SQLAlchemy, JWT/OAuth2 auth, pytest testing, OpenAPI, deployment, logging, performance, and microservices integration.",
+      "category": "development",
+      "author": "skillcreatorai",
+      "source": "skillcreatorai/Ai-Agent-Skills",
+      "license": "MIT",
+      "path": "skills/backend-fastapi",
+      "stars": 100,
+      "downloads": 0,
+      "featured": true,
+      "verified": true,
+      "tags": ["python", "fastapi", "pydantic", "sqlalchemy", "jwt", "oauth2", "pytest", "openapi", "asgi", "docker"]
+    },
+    {
+      "name": "backend-flask",
+      "description": "Build production-grade Python backends with Flask: routing, Jinja2 templates, app factory and blueprints, Flask-SQLAlchemy, REST APIs, sessions, pytest testing, OpenAPI docs, WSGI deployment, logging, and performance.",
+      "category": "development",
+      "author": "skillcreatorai",
+      "source": "skillcreatorai/Ai-Agent-Skills",
+      "license": "MIT",
+      "path": "skills/backend-flask",
+      "stars": 100,
+      "downloads": 0,
+      "featured": true,
+      "verified": true,
+      "tags": ["python", "flask", "jinja2", "flask-sqlalchemy", "rest", "sessions", "pytest", "openapi", "wsgi", "docker"]
+    },
+    {
+      "name": "ai-agent-fastapi-langgraph",
+      "description": "Build an enterprise-grade AI Agent skill platform using FastAPI + LangChain + LangGraph: skill registry, concurrent execution, state tracking, logging, retries, OpenAPI, testing, and Docker/Kubernetes deployment guidance.",
+      "category": "development",
+      "author": "skillcreatorai",
+      "source": "skillcreatorai/Ai-Agent-Skills",
+      "license": "MIT",
+      "path": "skills/ai-agent-fastapi-langgraph",
+      "stars": 100,
+      "downloads": 0,
+      "featured": true,
+      "verified": true,
+      "tags": ["python", "fastapi", "langchain", "langgraph", "agent", "openapi", "pytest", "docker", "kubernetes", "observability"]
     }
   ],
   "categories": [
@@ -530,7 +656,7 @@
       "id": "development",
       "name": "Development",
       "description": "Coding and software development skills",
-      "count": 13
+      "count": 21
     },
     {
       "id": "document",
@@ -554,7 +680,7 @@
       "id": "productivity",
       "name": "Productivity",
       "description": "Productivity and workflow skills",
-      "count": 12
+      "count": 13
     }
   ]
 }
